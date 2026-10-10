@@ -12,8 +12,8 @@ them.
 **Its labels are imperfect.** About a fifth of the "planets" it is scored against are unconfirmed candidates.
 
 **Variable stars are harder.** When a star's own brightness changes are larger than the transit, 84 of 85
-detectable injected planets are found, and 5 of 88 stars get an extra signal when nothing is injected. The one miss
-has a signal-to-noise of 9.5 against its star's own noise. Further signals are candidates for a person to inspect.
+detectable injected planets are found and 72 are also called planets. With nothing injected, 4 of 80 stars get an
+extra signal; the classifier calls three of those a binary or noise and sends one to manual review.
 
 **The pixel check is a reduced one** and exists for Kepler only. See [[Pixel Level Check]].
 
@@ -32,6 +32,7 @@ takes longer.
 | The map drew orbits without planets on them | 4,205 planets are placed where they are today |
 | On variable stars, 80 of 85 detectable injected planets were found | 84 of 85, after two bugs in the further-signal search were fixed |
 | 28 planets were left off the map for lack of a distance | 10 of them are placed from a measured parallax; 18 have none |
+| Further signals were reported without a verdict | Each one goes through the full classifier and gets planet / binary / noise probabilities |
 | A four-year Kepler star took 27 s when quiet and 60 to 140 s when variable | 15 s and 25 to 40 s on the same stars, with identical results |
 
 ## Questions

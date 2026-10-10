@@ -41,4 +41,5 @@ the period grows with every orbit, and once it passes a twentieth of an orbit th
 ## What is and is not to scale
 
 Distances between stars, sizes of orbits and relative sizes of planets are to scale. Orbits are drawn as seen from
-above: which way an orbit is turned on the sky is not in the catalogue for most systems.
+above. The table for each star lists the measured tilt of every orbit to our line of sight (90° is edge-on); which
+way an orbit is turned around that line has not been measured for any planet.

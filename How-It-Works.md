@@ -109,7 +109,8 @@ is judged before it is reported:
 - a further transit-like signal → reported.
 
 So rotation or pulsation can neither use up the search budget nor hide a planet. The run page lists every peak
-examined and what was decided about it. Further signals are candidates for inspection, not classified detections.
+examined and what was decided about it. Each further signal is then cut out from the others, detrended again, and put through the same vetting and
+classifier as the first, so it carries its own verdict.
 
 ## 9. Record
 
