@@ -117,5 +117,5 @@ the database. See [[Audit Log and Verification]].
 
 ## How long it takes
 
-A 27-day TESS sector takes a few seconds. A four-year Kepler star (60,000 measurements) takes about half a
-minute, longer on variable stars where step 8 makes several passes.
+A 27-day TESS sector takes a few seconds. A four-year Kepler star (60,000 measurements) takes about 15
+seconds, and 25 to 40 on variable stars where step 8 makes several passes.

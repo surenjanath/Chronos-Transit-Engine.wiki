@@ -31,7 +31,7 @@ takes longer.
 | KOI-143.01, a known false positive, reached the vetting queue | Called an eclipsing binary, P(planet) 0.03. It is a held-out star |
 | WASP-12 b scored 0.942, under its 0.95 bar | 0.988 |
 | The map drew orbits without planets on them | 4,202 planets are placed where they are today |
-| A four-year Kepler star took 40 s or more | The period search is 2.9 times faster with an identical result; about half a minute |
+| A four-year Kepler star took 27 s when quiet and 60 to 140 s when variable | 15 s and 25 to 40 s on the same stars, with identical results |
 
 ## Questions
 
