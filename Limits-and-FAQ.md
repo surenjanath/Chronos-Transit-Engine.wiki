@@ -11,9 +11,9 @@ them.
 
 **Its labels are imperfect.** About a fifth of the "planets" it is scored against are unconfirmed candidates.
 
-**Variable stars are harder.** When a star's own brightness changes are larger than the transit, 84 of 85
-detectable injected planets are found and 72 are also called planets. With nothing injected, 4 of 80 stars get an
-extra signal; the classifier calls three of those a binary or noise and sends one to manual review.
+**Variable stars are harder.** When a star's own brightness changes are larger than the transit, 120 of 124
+detectable injected planets are found and 103 are also called planets. With nothing injected, 2 of 105 stars get an
+extra signal; the classifier calls one a binary and sends the other to manual review.
 
 **The pixel check is a reduced one** and exists for Kepler only. See [[Pixel Level Check]].
 
@@ -30,7 +30,7 @@ takes longer.
 | KOI-143.01, a known false positive, reached the vetting queue | Called an eclipsing binary, P(planet) 0.03. It is a held-out star |
 | WASP-12 b scored 0.942, under its 0.95 bar | 0.988 |
 | The map drew orbits without planets on them | 4,205 planets are placed where they are today |
-| On variable stars, 80 of 85 detectable injected planets were found | 84 of 85, after two bugs in the further-signal search were fixed |
+| On variable stars, 80 of 85 detectable injected planets were found, and 4 of 80 stars got a false extra signal | 84 of 85 on the same trials and 2 of 80, after two bugs were fixed and a check that a signal's events agree with each other was added |
 | 28 planets were left off the map for lack of a distance | 15 of them are placed from a measured distance; 13 have none |
 | Further signals were reported without a verdict | Each one goes through the full classifier and gets planet / binary / noise probabilities |
 | A four-year Kepler star took 27 s when quiet and 60 to 140 s when variable | 15 s and 25 to 40 s on the same stars, with identical results |

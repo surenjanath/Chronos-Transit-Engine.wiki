@@ -106,6 +106,8 @@ is judged before it is reported:
   removed is a leftover only if dips also appear at the phases in between; a planet dips once per orbit;
 - the star's own variability (a smooth wave; a "dip" longer than any transit of this star could last; a dip no
   deeper than the star's wiggles at other phases) → divided out, search again;
+- a "dip" whose individual events disagree with each other (a few deep ones, the rest nothing) → the star's
+  irregular variations piled up by folding, not a transit;
 - a further transit-like signal → reported.
 
 So rotation or pulsation can neither use up the search budget nor hide a planet. The run page lists every peak
