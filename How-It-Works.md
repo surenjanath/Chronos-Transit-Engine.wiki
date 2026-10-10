@@ -90,10 +90,12 @@ The result is three probabilities and a disposition:
 
 | Disposition | When |
 |---|---|
-| Vetting queue | Planet is the most likely class and P(planet) ≥ 0.9 |
+| Vetting queue | Planet is the most likely class, no serious vetting flag, and P(planet) ≥ 0.9 |
 | Manual review | Planet is the most likely class but P(planet) < 0.9 |
-| False-positive suspect | Binary or noise is the most likely class |
-| No detection | The search found nothing above SDE 7 |
+| False positive: eclipsing binary | Binary is the most likely class |
+| Rejected: noise | Noise is the most likely class |
+| False-positive suspect | Planet is the most likely class but a serious vetting flag was raised |
+| No significant signal | The signal-to-noise is below 7.1 |
 
 ## 8. Look for more
 
@@ -115,5 +117,5 @@ the database. See [[Audit Log and Verification]].
 
 ## How long it takes
 
-A 27-day TESS sector takes a few seconds. A four-year Kepler star (60,000 measurements) takes 40 to 190 seconds,
-most of it in step 8 on variable stars.
+A 27-day TESS sector takes a few seconds. A four-year Kepler star (60,000 measurements) takes about half a
+minute, longer on variable stars where step 8 makes several passes.

@@ -5,8 +5,8 @@
 ## What is on it
 
 About 4,800 stars known to have planets, each placed from its measured position on the sky and its measured
-distance in the NASA Exoplanet Archive. Nothing is invented. A planet whose star has no measured distance is
-counted and left off.
+distance in the NASA Exoplanet Archive. Nothing is invented. A star with no listed distance is placed from its parallax when it has one;
+the 27 planets with neither are counted and left off.
 
 Zooming out from the Sun you pass, to scale: the planets' orbits, Voyager 1, the nearest stars, the cone of
 Kepler's field of view, and the line of microlensing discoveries towards the Galactic centre.
@@ -27,7 +27,18 @@ Kepler's field of view, and the line of microlensing discoveries towards the Gal
 "Travel there from Earth" animates the journey. Search finds any star or planet by name. Stars this engine has
 analysed are highlighted, and their run pages link to their place on the map.
 
+## Where each planet is today
+
+A dot on an orbit shows where that planet is right now.
+
+- **Solar System:** from each planet's mean motion around the Sun.
+- **Other stars:** a transit happens when the planet is on the line between its star and us. Count the orbits since a
+  measured transit and you know how far round it has gone. 4,202 of 6,418 planets can be placed this way.
+
+A planet gets no dot if it has no measured transit time, or if its period is not known well enough: the error in
+the period grows with every orbit, and once it passes a twentieth of an orbit the dot is left off.
+
 ## What is and is not to scale
 
-Distances between stars, sizes of orbits and relative sizes of planets are to scale. Orbits are drawn face-on:
-the tilt and direction of an orbit on the sky are not in the catalogue for most systems.
+Distances between stars, sizes of orbits and relative sizes of planets are to scale. Orbits are drawn as seen from
+above: which way an orbit is turned on the sky is not in the catalogue for most systems.

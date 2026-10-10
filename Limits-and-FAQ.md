@@ -13,7 +13,8 @@ them.
 
 **Variable stars are harder.** When a star's own brightness changes are larger than the transit, 2 of 48
 injected planets were missed and 2 of 45 stars got a spurious extra signal. Further signals are candidates for
-a person to inspect.
+a person to inspect. Both misses sit near signal-to-noise 10 against the star's own correlated noise; catching them
+would mean more spurious signals.
 
 **The pixel check is a reduced one** and exists for Kepler only. See [[Pixel Level Check]].
 
@@ -21,6 +22,16 @@ a person to inspect.
 takes longer.
 
 **A probability is not a confirmation.**
+
+## Limits cleared
+
+| Was | Now |
+|---|---|
+| Kepler-8 b, a confirmed planet, sat in manual review at 0.899 | 0.987, in the vetting queue |
+| KOI-143.01, a known false positive, reached the vetting queue | Called an eclipsing binary, P(planet) 0.03. It is a held-out star |
+| WASP-12 b scored 0.942, under its 0.95 bar | 0.988 |
+| The map drew orbits without planets on them | 4,202 planets are placed where they are today |
+| A four-year Kepler star took 40 s or more | The period search is 2.9 times faster with an identical result; about half a minute |
 
 ## Questions
 
