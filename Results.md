@@ -70,8 +70,9 @@ These are on held-out stars. In cross-validation on training stars a bar of 0.3 
 ## Finding the signal in the first place
 
 The figures above start from a known period. In the **blind benchmark** the pipeline gets only the photometry.
-On 90 held-out stars with an earlier version of the classifier: period found exactly for 55 of 60 periodic
-signals (2 more at an alias), 29 of 30 planets called planets, 2 of 60 false positives in the queue.
+On 90 held-out stars with the current classifier: all 30 planets called planets (25 straight to the queue), 2 of
+60 other signals in the queue (one of them now a NASA candidate), planet-or-not right for 87 of 90, period found
+exactly for 54 of 60 periodic signals.
 
 **Injection and recovery.** Transits injected into real quiet stars are recovered 98% of the time at
 signal-to-noise 10 or more, half the time at the 7.1 detection threshold, and 4% below 4.5. No classifier can
