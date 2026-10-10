@@ -102,7 +102,8 @@ The result is three probabilities and a disposition:
 The signal just found is removed and the search runs again, up to two more times by default. Each strong peak
 is judged before it is reported:
 
-- a leftover of something already found → removed, search again;
+- a leftover of something already found → removed, search again. A peak at a whole multiple of a period already
+  removed is a leftover only if dips also appear at the phases in between; a planet dips once per orbit;
 - the star's own variability (a smooth wave; a "dip" longer than any transit of this star could last; a dip no
   deeper than the star's wiggles at other phases) → divided out, search again;
 - a further transit-like signal → reported.

@@ -11,10 +11,9 @@ them.
 
 **Its labels are imperfect.** About a fifth of the "planets" it is scored against are unconfirmed candidates.
 
-**Variable stars are harder.** When a star's own brightness changes are larger than the transit, 2 of 48
-injected planets were missed and 2 of 45 stars got a spurious extra signal. Further signals are candidates for
-a person to inspect. Both misses sit near signal-to-noise 10 against the star's own correlated noise; catching them
-would mean more spurious signals.
+**Variable stars are harder.** When a star's own brightness changes are larger than the transit, 84 of 85
+detectable injected planets are found, and 5 of 88 stars get an extra signal when nothing is injected. The one miss
+has a signal-to-noise of 9.5 against its star's own noise. Further signals are candidates for a person to inspect.
 
 **The pixel check is a reduced one** and exists for Kepler only. See [[Pixel Level Check]].
 
@@ -30,7 +29,9 @@ takes longer.
 | Kepler-8 b, a confirmed planet, sat in manual review at 0.899 | 0.987, in the vetting queue |
 | KOI-143.01, a known false positive, reached the vetting queue | Called an eclipsing binary, P(planet) 0.03. It is a held-out star |
 | WASP-12 b scored 0.942, under its 0.95 bar | 0.988 |
-| The map drew orbits without planets on them | 4,202 planets are placed where they are today |
+| The map drew orbits without planets on them | 4,205 planets are placed where they are today |
+| On variable stars, 80 of 85 detectable injected planets were found | 84 of 85, after two bugs in the further-signal search were fixed |
+| 28 planets were left off the map for lack of a distance | 10 of them are placed from a measured parallax; 18 have none |
 | A four-year Kepler star took 27 s when quiet and 60 to 140 s when variable | 15 s and 25 to 40 s on the same stars, with identical results |
 
 ## Questions
