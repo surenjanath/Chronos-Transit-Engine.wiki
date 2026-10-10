@@ -31,7 +31,7 @@ takes longer.
 | WASP-12 b scored 0.942, under its 0.95 bar | 0.988 |
 | The map drew orbits without planets on them | 4,205 planets are placed where they are today |
 | On variable stars, 80 of 85 detectable injected planets were found | 84 of 85, after two bugs in the further-signal search were fixed |
-| 28 planets were left off the map for lack of a distance | 10 of them are placed from a measured parallax; 18 have none |
+| 28 planets were left off the map for lack of a distance | 15 of them are placed from a measured distance; 13 have none |
 | Further signals were reported without a verdict | Each one goes through the full classifier and gets planet / binary / noise probabilities |
 | A four-year Kepler star took 27 s when quiet and 60 to 140 s when variable | 15 s and 25 to 40 s on the same stars, with identical results |
 

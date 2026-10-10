@@ -6,7 +6,7 @@
 
 About 4,800 stars known to have planets, each placed from its measured position on the sky and its measured
 distance in the NASA Exoplanet Archive. Nothing is invented. A star with no listed distance is placed from its parallax, from the archive or
-from Gaia DR3 (matched by position and brightness); the 18 planets whose stars have neither are counted and left off.
+from Gaia DR3 (matched by position and brightness); or from a distance measured elsewhere for five well-known cases; the 13 planets with none are counted and left off.
 
 Zooming out from the Sun you pass, to scale: the planets' orbits, Voyager 1, the nearest stars, the cone of
 Kepler's field of view, and the line of microlensing discoveries towards the Galactic centre.
@@ -33,7 +33,7 @@ A dot on an orbit shows where that planet is right now.
 
 - **Solar System:** from each planet's mean motion around the Sun.
 - **Other stars:** a transit happens when the planet is on the line between its star and us. Count the orbits since a
-  measured transit and you know how far round it has gone. 4,205 of 6,427 planets can be placed this way.
+  measured transit and you know how far round it has gone. 4,205 of 6,432 planets can be placed this way.
 
 A planet gets no dot if it has no measured transit time, or if its period is not known well enough: the error in
 the period grows with every orbit, and once it passes a twentieth of an orbit the dot is left off.
