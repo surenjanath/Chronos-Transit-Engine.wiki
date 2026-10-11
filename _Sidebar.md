@@ -9,6 +9,7 @@
 - [[Results]]
 - [[Searching for More Planets]]
 - [[Research and Reports]]
+- [[The System View]]
 - [[Signal Check]]
 - [[The Trained Model]]
 - [[Running It]]
