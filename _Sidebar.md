@@ -8,6 +8,7 @@
 - [[Data and Training]]
 - [[Results]]
 - [[Searching for More Planets]]
+- [[Research and Reports]]
 - [[Signal Check]]
 - [[The Trained Model]]
 - [[Running It]]
