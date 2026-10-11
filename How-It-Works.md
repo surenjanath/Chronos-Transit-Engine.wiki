@@ -110,7 +110,9 @@ is judged before it is reported:
   irregular variations piled up by folding, not a transit;
 - a further transit-like signal → reported.
 
-So rotation or pulsation can neither use up the search budget nor hide a planet. The run page lists every peak
+So rotation or pulsation can neither use up the search budget nor hide a planet. If a variable star yields nothing
+more, the search follows the curve more closely (a 0.75-day filter) and looks once more; what that second sweep
+finds is kept only if the classifier calls it a planet. The run page lists every peak
 examined and what was decided about it. Each further signal is then cut out from the others, detrended again, and put through the same vetting and
 classifier as the first, so it carries its own verdict.
 

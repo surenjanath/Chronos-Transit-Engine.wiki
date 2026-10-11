@@ -11,7 +11,7 @@ them.
 
 **Its labels are imperfect.** About a fifth of the "planets" it is scored against are unconfirmed candidates.
 
-**Variable stars are harder.** When a star's own brightness changes are larger than the transit, 120 of 124
+**Variable stars are harder.** When a star's own brightness changes are larger than the transit, 122 of 124
 detectable injected planets are found and 103 are also called planets. With nothing injected, 2 of 105 stars get an
 extra signal; the classifier calls one a binary and sends the other to manual review.
 
