@@ -52,7 +52,9 @@ signals, which is why three-class agreement (83%) is far below the planet-or-not
 **Why is the network alone so much worse than the whole?** It sees only the shape of the folded dip. The
 measurements that settle most cases, such as where on the detector the light was lost, are not in that shape.
 
-**Can I have the model?** Open an issue on the repository.
+**Can I have the model?** It is in the repository, in `models/`. See [[The Trained Model]].
+
+**Can I build on this?** Yes. Code and model are under the MIT licence.
 
 **Can I use my own data?** Yes: upload a CSV of time and flux on the New analysis page.
 

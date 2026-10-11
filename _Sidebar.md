@@ -9,6 +9,7 @@
 - [[Results]]
 - [[Searching for More Planets]]
 - [[Signal Check]]
+- [[The Trained Model]]
 - [[Running It]]
 - [[Audit Log and Verification]]
 - [[The Map]]

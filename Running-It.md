@@ -10,9 +10,8 @@ cd Chronos-Transit-Engine
 ./run.sh            # http://127.0.0.1:8765
 ```
 
-The first start creates a virtual environment, sets up the database, and trains a classifier on simulated stars
-if none exists (about ten minutes). That model works but is not the one measured in the paper; for that, train
-on real data ([[Data and Training]]) or request the model files by opening an issue.
+The first start creates a virtual environment, sets up the database, and installs the trained model that ships
+with the repository ([[The Trained Model]]). Nothing has to be downloaded or trained first.
 
 ## Pages
 
@@ -43,6 +42,8 @@ python manage.py benchmark               # blind runs on held-out stars (--per-c
 python manage.py injection_study         # injection and recovery (--trials N)
 python manage.py verify                  # acceptance checks
 python manage.py autopilot               # one automation cycle (--loop to continue)
+python manage.py survey                  # blind runs on every star on disk; lists signals NASA does not have
+python manage.py variable_study          # planets injected into variable stars (--seed N, --no-injection)
 python -m pytest                         # tests
 ```
 
@@ -76,5 +77,6 @@ Pipeline defaults, changeable on the Settings page:
 | `cte/` | The science, with no web framework in it: cleaning, search, physics, vetting, pixels, networks, second stage, signal check, ingest, logging, verification |
 | `engine/` | The Django app: models, views, forms, background jobs, commands |
 | `templates/`, `static/` | Pages, one stylesheet, plot scripts |
+| `models/` | The trained model |
 | `docs/` | The paper and screenshots |
 | `data/` | Everything generated or downloaded. Not in the repository |

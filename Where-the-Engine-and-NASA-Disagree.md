@@ -118,6 +118,15 @@ places:
    changes. This engine's [[Searching for More Planets|search for further signals]] is aimed at exactly this, and
    testing shows it finds 122 of 124 planets injected into such stars.
 
-So far that search has been run on a few hundred stars. Running it on all 7,496 stars on disk, and listing every
-further signal that the classifier calls a planet and no NASA table contains, is the honest way to look for a
-missed planet with this engine. It would take about ten hours of computing.
+So far that search has been run on a few hundred stars. `python manage.py survey` runs it on every star on disk,
+classifies each signal, compares it with NASA's tables, and writes what is left to `data/survey_unlisted.csv`.
+That is the honest way to look for a missed planet with this engine.
+
+## How much of NASA's data this is
+
+A small part. The engine holds light curves for 7,496 Kepler stars: those where NASA's pipeline flagged a signal
+and the Kepler team labelled it. Kepler observed about 200,000 stars. A planet missed outright, on a star where
+nothing was ever flagged, would be among the others, and none of that data is here.
+
+Anyone with more disk and time can go further: `build_kepler_dataset` downloads more stars, and `survey` picks up
+where it stopped.

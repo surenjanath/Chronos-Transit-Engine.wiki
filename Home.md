@@ -21,6 +21,7 @@ has the full measurement.
 | See the measured accuracy and what limits it | [[Results]] |
 | Know how it looks for a second or third planet, and how that was tested | [[Searching for More Planets]] |
 | Get a verdict from a few numbers, with no light curve | [[Signal Check]] |
+| Use the trained model, or build on it | [[The Trained Model]] |
 | Install it and run the commands | [[Running It]] |
 | Trust a result: audit trail and self-tests | [[Audit Log and Verification]] |
 | Use the map of planetary systems | [[The Map]] |
@@ -50,6 +51,5 @@ has the full measurement.
 
 ## The trained model
 
-The model files are not in the repository. To request them, open an
-[issue](https://github.com/surenjanath/Chronos-Transit-Engine/issues). Everything needed to train your own is
-in the code; see [[Data and Training]].
+The trained model ships with the repository and is installed on first start: clone, run `./run.sh`, and it
+classifies with the full model straight away. See [[The Trained Model]]. Code and model are under the MIT licence.

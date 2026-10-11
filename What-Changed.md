@@ -2,6 +2,13 @@
 
 A record of the larger changes, newest first, with what each one measured.
 
+## Open for others to build on
+
+- The trained model is in the repository and installs on first start. See [[The Trained Model]].
+- MIT licence for code and model.
+- `manage.py survey`: the blind pipeline over every star on disk, listing signals no NASA table contains.
+- `manage.py variable_study`: the injection test on variable stars, so a change to the search can be measured.
+
 ## Further signals on variable stars
 
 | Change | Effect |
