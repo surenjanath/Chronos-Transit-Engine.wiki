@@ -51,3 +51,26 @@ The pixel-level test is reported as "no shift seen, but the test is weak at this
 ## Example
 
 The report on the 11.146-day signal on Kepler-783 is in the repository: `docs/reports/kepler-783-11.146d.pdf`. Analysed on its own it comes out at 87 ppm, S/N 13.7, 93.5% planet with the pixel and centroid checks included, and no test counting against it. Odd and even transits differ by 2.5σ (109 and 64 ppm), below the 3σ line but worth a second look. It remains a candidate signal.
+
+## Data packet, transit timing, statistical validation
+
+**Data packet.** Every finished run can be downloaded as a zip: `summary.json` (target, ephemeris, transit parameters, host star, every vetting measurement, classifier verdict, NASA's objects on the star, run id and audit hash), `folded_transit.csv` (time from mid-transit in days, flux, error: the form TRICERATOPS and DAVE take), `transit_times.csv` when transits can be timed, and `validation.json` when TRICERATOPS has been run.
+
+**Transit timing** (`cte/ttv.py`). The fitted transit shape is slid across each well-covered transit to find its mid-time; the times are compared with the best constant period, and the residuals searched for a sine wave, with its false-alarm chance from 200 shuffles. A transit is only timed when it stands at least 3 times above the noise on its own. In a test, a 20-minute wave injected into synthetic data is recovered at 19.4 minutes; the same data without it gives no detection.
+
+**Statistical validation** (`manage.py validate RUN`, `tools/triceratops_validate.py`). TRICERATOPS (Giacalone et al. 2021) weighs the transit against every way a star in or near the aperture could imitate it. It runs in its own Python 3.11 environment, reads the packet, uses the Kepler pipeline's own apertures for four quarters, and repeats the calculation five times because the result is a Monte Carlo estimate. Field stars come from Gaia DR3 through a direct, time-limited query (the job queue TRICERATOPS uses by default hung on a busy archive).
+
+### Kepler-783, 11.146 days
+
+| | Result |
+|---|---|
+| False-positive probability (FPP) | 7.4% ± 0.4% over 5 runs |
+| Part owed to known nearby stars (NFPP) | 0.10% ± 0.01% |
+| Usual thresholds | validated: FPP < 1.5% and NFPP < 0.1%; likely planet: FPP < 50% and NFPP < 0.1% |
+| Class by those thresholds | **not validated**: the FPP is above 1.5%, and the NFPP sits on the 0.1% line (four of five runs just above it) |
+| Where the probability goes | planet on the target 72%; planet on the target, which has an unseen bound companion 21%; planet on an unseen bound companion 7.3%; eclipsing-binary scenarios together under 0.1% |
+| With the multi-planet factor of 50 (Lissauer et al. 2012) | FPP 0.15%; the NFPP is unchanged |
+| Timing of the candidate itself | not measurable: each transit stands 1.5 times above the noise |
+| Timing of Kepler-783 c | 127 transits timed, 11.1 minutes of scatter, no wave (best fit 5 minutes, 73% chance of noise) |
+
+Nearly all of the 7.4% is one scenario: a planet, but orbiting an unseen companion star bound to the target. No high-resolution imaging was used, and imaging is what rules that scenario out. Eclipsing binaries are essentially excluded. The flat timing of planet c neither supports nor counts against the candidate: at a period ratio of 1.58 the expected pull is below what 11-minute timing can show.
