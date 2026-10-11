@@ -19,11 +19,13 @@ has the full measurement.
 | Understand the check on Kepler's raw pixels | [[Pixel Level Check]] |
 | Know what it was trained on and how the test was kept fair | [[Data and Training]] |
 | See the measured accuracy and what limits it | [[Results]] |
+| Know how it looks for a second or third planet, and how that was tested | [[Searching for More Planets]] |
 | Get a verdict from a few numbers, with no light curve | [[Signal Check]] |
 | Install it and run the commands | [[Running It]] |
 | Trust a result: audit trail and self-tests | [[Audit Log and Verification]] |
 | Use the map of planetary systems | [[The Map]] |
 | Know what it cannot do | [[Limits and FAQ]] |
+| See what changed and what was tried and dropped | [[What Changed]] |
 | Look up a term | [[Glossary]] |
 
 ## The idea in one picture
