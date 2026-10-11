@@ -25,6 +25,7 @@ has the full measurement.
 | Trust a result: audit trail and self-tests | [[Audit Log and Verification]] |
 | Use the map of planetary systems | [[The Map]] |
 | Know what it cannot do | [[Limits and FAQ]] |
+| Know whether it has found anything NASA has not | [[Where the Engine and NASA Disagree]] |
 | See what changed and what was tried and dropped | [[What Changed]] |
 | Look up a term | [[Glossary]] |
 
