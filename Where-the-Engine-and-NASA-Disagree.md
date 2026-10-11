@@ -130,3 +130,31 @@ nothing was ever flagged, would be among the others, and none of that data is he
 
 Anyone with more disk and time can go further: `build_kepler_dataset` downloads more stars, and `survey` picks up
 where it stopped.
+
+## Blind survey of 3,242 stars (11 October 2026)
+
+`manage.py survey` ran the whole pipeline blind on 3,242 of the 7,496 Kepler stars on disk (it was stopped there; it resumes where it stopped). Every signal was compared with NASA's Objects of Interest and with all four Kepler detection lists (Q1–Q12, Q1–Q16, DR24, DR25), at the same period, at the usual aliases, and at whole fractions of longer periods (the search stops at 30 days, so a 30-day-plus planet turns up at period / n).
+
+| | Count |
+|---|---|
+| Stars surveyed | 3,242 |
+| Signals found | 4,065 |
+| In no NASA table | 458 |
+| Of those, called a planet | 56 |
+| Of those, P(planet) ≥ 0.9 | 21 |
+
+**Read this before the list.** With nothing injected, the engine reports a spurious further signal on about 2 of every 105 variable stars. Across 3,242 stars that is dozens of false extras expected, the same order as the 56 found. So no entry here is established by being on the list; each one has to stand on its own inspection.
+
+Signals that pass a first triage (host has a confirmed planet or candidate, single events agree with each other, period not a simple ratio of a catalogued one):
+
+| Star | NASA lists | Signal | Depth | S/N | Event χ² | P(planet) |
+|---|---|---|---|---|---|---|
+| Kepler-783 (KIC 10337517) | 4.293 d, 7.054 d | 11.1459 d | 67 ppm | 8.2 | 1.18 | 0.978 |
+| Kepler-1210 (KIC 10863608) | 8.071 d | 3.6192 d | 126 ppm | 7.2 | 0.97 | 0.992 |
+| KOI-396 (KIC 4252322) | 14.592 d | 5.8198 d | 41 ppm | 7.5 | 1.41 | 0.983 |
+| KOI-437 (KIC 11824222) | 15.841 d | 8.3152 d | 143 ppm | 9.1 | 5.89 | 0.985 |
+| Kepler-1310 (KIC 5513012) | 0.679 d | 24.9039 d | 112 ppm | 7.5 | 4.15 | 0.955 |
+
+Only Kepler-783 has been looked at further. With the two known planets' transits removed (`manage.py isolate_signal`), the 11.146-day signal becomes the strongest in the light curve: S/N 13.7, 76 ± 9 ppm in the folded data, the same depth in odd and even transits (97 ± 17 and 63 ± 16 ppm) and in the two halves of the mission (89 ± 16 and 69 ± 16 ppm). The pixel-level check shows no significant shift, but it has little power at this depth: the confirmed planet b, equally shallow, gives an equally noisy answer. Figure: `docs/figures/kepler-783-signal.png`. It is a candidate signal, not a planet.
+
+Set aside in triage: signals on stars whose catalogued object is a false positive, signals with uneven events (χ² above 10), a signal on Kepler-3 (a heavily spotted star), one 3% from a confirmed planet's period on Kepler-1804, and ones near 5/3 or 1/8 of a catalogued period.
