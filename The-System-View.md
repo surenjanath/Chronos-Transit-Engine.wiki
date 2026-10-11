@@ -38,3 +38,18 @@ Phase 0 is a transit: the planet in front of the star, towards us (the bottom of
 A link can open the view in a given state: `#system=planet`, `#system=star`, `#system=hz,sol`.
 
 The printed report carries one still frame of the system and a table of every body in it.
+
+## On the Map
+
+The Map page has the same view for every planetary system in the archive. Select a star on the map, use "Show on map" in either table, or type a star or planet name in the search box: the system opens above the map, and a planet found by name is the one selected. "Where it is on the map" scrolls down to the star's place in the Galaxy; "Close" clears the selection.
+
+What differs from a run's view:
+
+- Every planet shown is a confirmed one from the archive; there is no engine candidate.
+- A planet with a measured year but no measured orbit size, or the other way round, has the missing one worked out from Kepler's third law and the star's mass, and the panel says so. A planet with neither is not drawn and is named under the view.
+- A star with no measured temperature and radius (a pulsar, for instance) has no habitable zone and is drawn pale.
+- Planet masses of a hundred Earths or more are given in Jupiters.
+
+## The clock
+
+The Rate slider is paced to the system: at its middle, the innermost planet goes round in eight seconds, whether its year is eighteen hours or fifty-seven years. The readout says how much time passes per second.
